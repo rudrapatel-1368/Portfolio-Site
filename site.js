@@ -2,8 +2,8 @@
 {
   const root = document.documentElement;
 
-  /* ---------- 1. Dark mode. The choice is remembered on this device. ---------- */
-  const saved = () => { try { return localStorage.getItem('theme'); } catch { return root.dataset.theme; } };
+  /* ---------- 1. Dark mode, on by default. The visitor's choice is remembered on their device. ---------- */
+  const saved = () => { try { return localStorage.getItem('theme') || 'dark'; } catch { return root.dataset.theme; } };
   const paint = (theme) => {
     root.dataset.theme = theme === 'dark' ? 'dark' : 'light';
     document.getElementById('theme').setAttribute('aria-pressed', theme === 'dark');
