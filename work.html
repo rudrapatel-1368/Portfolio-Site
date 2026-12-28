@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work, Rudra Patel</title>
+<meta name="description" content="SAGE, a star orbit you can drag; PARSE, a live AI app; and Hajri Mitra, 4th place at SFIC.">
+<meta property="og:title" content="Work, Rudra Patel">
+<meta property="og:description" content="SAGE, a star orbit you can drag; PARSE, a live AI app; and Hajri Mitra, 4th place at SFIC.">
+<meta property="og:image" content="https://rudrapatel1368.vercel.app/img/og.jpg">
+<meta property="og:url" content="https://rudrapatel1368.vercel.app/work.html">
+<link rel="canonical" href="https://rudrapatel1368.vercel.app/work.html">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="img/favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<style>@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"light"}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+<link rel="prefetch" href="index.html">
+<link rel="prefetch" href="about.html">
+<script type="speculationrules">{"prerender":[{"urls":["index.html","about.html"],"eagerness":"eager"}]}</script>
+<link rel="prefetch" href="img/puppy.webp" as="image">
+<noscript><style>#theme,.panel,#sky,#register,.try{display:none!important}</style></noscript>
+</head>
+<body>
+<header class="bar"><nav class="top in" aria-label="Main"><button id="theme" type="button" aria-label="Dark mode" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.500 10.500z"/><g class="sun"><circle cx="12" cy="12" r="4.200"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M19.100 4.900l-1.800 1.800M6.700 17.300l-1.800 1.800"/></g></svg></button><a href="index.html">Home</a><a href="work.html" aria-current="page">Work</a><a href="about.html">About</a></nav></header>
+<main>
+  <div class="in" id="head"><h1>Work</h1>
+    <div id="views" role="group" aria-label="Choose a view"><button type="button" value="bento"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 0h7v16H0zM9 0h7v7H9zM9 9h7v7H9z"/></svg>Bento</button><button type="button" value="wheel"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 0h12v2H2zM0 4h16v8H0zM2 14h12v2H2z"/></svg>Wheel</button></div></div>
+  <section id="wheel" aria-label="Projects. Use the up and down arrow keys to turn the wheel.">
+    <div id="glow"></div>
+    <canvas id="canvas"></canvas>
+    <a id="cap" href="#sage" aria-live="polite"><strong id="name"></strong><span id="tags"></span></a>
+    <span id="label" aria-hidden="true">View project</span>
+    <svg width="0" height="0" aria-hidden="true"><filter id="goo1" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="0"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 14 -5"/></filter><filter id="goo2" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="0"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 12 -4"/></filter></svg>
+  </section>
+  <section class="in" id="bento" aria-label="Projects"></section>
+  <div class="in end" id="details">
+  <p id="back"><a href="#">All work</a></p>
+  <article class="job g pair" id="sage">
+    <div class="s2 say"><div><h2>SAGE</h2><p class="lead">One star, one black hole, sixteen years per lap.</p>
+      <p>The star's path gives away the black hole's mass, and I'm learning the orbital mechanics to work it out. So far I've stepped Earth around the Sun and made a first plot of the star S2. Fitting the real data comes next.</p>
+      <div class="links"><a href="https://github.com/rudrapatel-1368/SAGE">Follow it on GitHub</a></div></div>
+      <div class="panel">
+        <div class="when"><label for="time">Star S2</label><output id="date" for="time"></output></div>
+        <input id="time" type="range" step="0.01">
+        <p class="read" id="read"></p>
+        <div class="btns"><button id="play" type="button">Play one orbit</button><button id="today" type="button">Go to today</button></div>
+        <p class="src">Calculated from the <a href="https://www.aanda.org/articles/aa/full_html/2021/03/aa40208-20/T2.html">GRAVITY Collaboration's 2021 orbit</a>. Small background stars are decoration.</p>
+      </div></div>
+    <div class="s2"><svg class="sky" id="sky" viewBox="-78 -184.5 188 211" role="img" aria-label="The tall, narrow orbit of star S2 around the black hole Sagittarius A star. The blue part is the path covered since its closest approach in 2018."></svg></div>
+  </article>
+  <article class="job g pair" id="parse">
+    <div class="s2 say"><div><h2>PARSE</h2><p class="lead">Describe a business in plain words, get back a plan a developer can build.</p></div>
+      <div><p>It returns ranked recommendations, an architecture diagram and a written document. I built it alone, starting with no web development experience.</p>
+      <div class="links"><a href="https://tryparseai.vercel.app">Open the app</a><a href="https://github.com/rudrapatel-1368/PARSE">Read the code</a></div></div></div>
+    <a class="s2 fig" href="https://tryparseai.vercel.app" aria-label="Open PARSE"><img src="img/parse.webp" alt="PARSE home page: the name in large cream letters on black, with a search button below"></a>
+  </article>
+  <article class="job g pair" id="hajri-mitra">
+    <div class="s2 say"><div><h2>Hajri Mitra</h2><p class="lead"><span class="mark">4th place</span> at SFIC, Gandhinagar</p>
+      <p>An AI attendance-alert app for schools, built by our team at a Government of Gujarat hackathon. It notices when a child starts missing school, and it always tells the teacher why.</p>
+      <p class="try">Try it. Mark this student absent and see what gets noticed. The outlined square is today.</p></div>
+      <div class="panel">
+        <div id="alert" aria-live="polite"><strong id="verdict"></strong><ul id="why"></ul></div>
+        <div class="btns" id="examples" role="group" aria-label="Examples"><button type="button" value="mondays">Misses Mondays</button><button type="button" value="week">Gone this week</button><button type="button" value="fading">Slowly fading</button><button type="button" value="clear">Clear</button></div>
+        <p class="src">A made-up student, checked with the app's four real rules. The app only suggests; the teacher decides what to do.</p>
+      </div></div>
+    <div class="s2" id="register">
+      <div class="spans"><span>6 weeks before <b id="base"></b></span><span>Last 3 weeks <b id="recent"></b></span></div>
+      <div id="days" role="group" aria-label="Attendance register. P is present, A is absent. Arrow keys move, space marks."></div>
+      <div class="weekly"><span>100%<i>0%</i></span><svg viewBox="0 0 900 104" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8H900M0 96H900"/><polyline id="trend"/></svg></div>
+    </div>
+    <figure class="all"><img src="img/hajri.webp" width="1800" height="1134" loading="lazy" alt="Hajri Mitra home page: the headline Know before a child drops out, next to a sample alert showing falling attendance"><figcaption>The app's home page. It runs in Gujarati, Hindi and English.</figcaption></figure>
+  </article>
+  </div>
+</main>
+<footer id="contact"><div class="in g">
+  <div class="s2"><a class="mail" href="mailto:rudra1368patel@gmail.com">rudra1368patel@gmail.com</a></div>
+  <div class="s2 links"><a href="https://github.com/rudrapatel-1368">GitHub</a><a href="https://www.linkedin.com/in/rudra-patel-b9a323414">LinkedIn</a><a href="https://x.com/rudra1368patel">X</a></div>
+</div></footer>
+<script src="orbit.js"></script>
+<script src="register.js"></script>
+<script src="work.js"></script>
+</body>
+</html>
